@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Wallah - Laundry Mart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f8fc;
+            color: #333;
+        }
+
+        header {
+            background-color: #168aad;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        section {
+            width: 80%;
+            margin: 25px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #168aad;
+        }
+
+        .laundry-image {
+            display: block;
+            width: 80%;
+            max-width: 600px;
+            height: 300px;
+            object-fit: cover;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #168aad;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eef7fa;
+        }
+
+        /* Book Now Section */
+        .book-now {
+            text-align: center;
+        }
+
+        .book-now p {
+            font-size: 18px;
+        }
+
+        .book-button {
+            display: inline-block;
+            background-color: #168aad;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .book-button:hover {
+            background-color: #0b7285;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #168aad;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to Laundry Wallah / Laundry Mart</h1>
+        <p>Your trusted laundry service partner</p>
+    </header>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Laundry Wallah / Laundry Mart</h2>
+
+        <p>
+            Laundry Wallah / Laundry Mart is a reliable and professional laundry
+            service that makes your daily laundry work simple and convenient.
+            We provide high-quality washing, drying, ironing and folding services.
+            Our team takes proper care of your clothes and uses modern equipment
+            for better cleaning. We focus on cleanliness, quality and timely delivery.
+            Whether you need regular laundry or special garment care, we are here
+            to provide an easy and affordable solution for all your laundry needs.
+        </p>
+    </section>
+
+    <!-- Image Section -->
+    <section>
+        <h2>Our Laundry</h2>
+
+        <img
+            class="laundry-image"
+            src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=900&q=80"
+            alt="Laundry Service">
+    </section>
+
+    <!-- Services Section -->
+    <section>
+        <h2>Our Services</h2>
+
+        <ul>
+            <li>Washing and Drying</li>
+            <li>Ironing and Folding</li>
+            <li>Dry Cleaning</li>
+            <li>Stain Removal</li>
+            <li>Express Laundry Services</li>
+            <li>Special Garment Care</li>
+            <li>Blanket and Curtain Cleaning</li>
+        </ul>
+    </section>
+
+    <!-- Price List Section -->
+    <section>
+        <h2>Price List</h2>
+
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Washing and Drying</td>
+                <td>₹10.00</td>
+            </tr>
+
+            <tr>
+                <td>Ironing and Folding</td>
+                <td>₹5.00</td>
+            </tr>
+
+            <tr>
+                <td>Dry Cleaning</td>
+                <td>₹50.00</td>
+            </tr>
+
+            <tr>
+                <td>Stain Removal</td>
+                <td>₹30.00</td>
+            </tr>
+
+            <tr>
+                <td>Express Service</td>
+                <td>₹20.00</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Book Now Section -->
+    <section class="book-now">
+        <h2>Book Now</h2>
+
+        <p>
+            Ready to give your clothes the best care?
+            Book our laundry service today!
+        </p>
+
+        <a href="mailto:laundrywallah@example.com" class="book-button">
+            Book Now
+        </a>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <h3>Laundry Wallah / Laundry Mart</h3>
+
+        <p>
+            Clean Clothes • Fresh Life • Happy You
+        </p>
+
+        <p>
+            📞 Contact: +91 98765 43210
+            &nbsp; | &nbsp;
+            📧 Email: laundrywallah@example.com
+        </p>
+
+        <p>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Price List</a>
+            <a href="#">Book Now</a>
+        </p>
+
+        <p>
+            &copy; 2026 Laundry Wallah / Laundry Mart. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
